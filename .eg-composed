@@ -1,7 +1,7 @@
 {
   "composedBy": "compose-eg.cjs",
-  "edition": "2026.12.3",
-  "upstreamCommit": "9c5e7d25a525f938a2b1dcbf92213c0c1b2b46d6",
-  "upstreamTag": "v2.6.195",
+  "edition": "2026.12.4",
+  "upstreamCommit": "d93edce10017a7513ff8f3b51f07452af5d96b2d",
+  "upstreamTag": "v2.6.196",
   "note": "This tree is generated. Edit upstream and recompose — discovery tools skip trees carrying this marker."
 }
