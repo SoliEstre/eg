@@ -1,20 +1,20 @@
-# EG OS — edition 2026.12.4
+# EG OS — edition 2026.12.5
 
 > This repository is **composed**, not authored. Every file here is extracted from a single
 > upstream commit by `compose-eg.cjs`. Do not edit it in place — fix it upstream and recompose.
 
 | | |
 |---|---|
-| Edition | `2026.12.4` |
+| Edition | `2026.12.5` |
 | Upstream | [EstreGenesis](https://github.com/SoliEstre/EstreGenesis) |
-| Source commit | `d93edce10017a7513ff8f3b51f07452af5d96b2d` |
-| Source tag | `v2.6.196` |
+| Source commit | `d39f11e16a5e03ddf8bfe03fe28b7a93d01f9876` |
+| Source tag | `v2.6.197` |
 
 ## Modules in this edition
 
 | Module | Version | Spec |
 |---|---|---|
-| `estregenesis` | 0.5.0 | _(kit — no spec)_ |
+| `estregenesis` | 0.6.0 | _(kit — no spec)_ |
 | `constellation` | 0.3.48 | [Constellation.md](Constellation.md) |
 | `superscalar` | 0.5.42 | [Superscalar.md](Superscalar.md) |
 | `hyperbrief` | 0.9.3 | [Hyperbrief.md](Hyperbrief.md) |
@@ -35,12 +35,12 @@ separately because the table above counts what an adopter can *install*.
 
 | File | Marker |
 |---|---|
-| `AI_Native_Project_Master_Seed_Prompt.md` | v2.7.0 |
-| `AI_Native_Project_Seed_Prompt_Compact.md` | v2.7.0 |
-| `AI_Native_Project_Seed_Prompt_Lite.md` | v2.7.0 |
-| `AI_Native_프로젝트_마스터_시드_프롬프트.md` | v2.7.0 |
-| `AI_Native_프로젝트_시드_프롬프트_Compact.md` | v2.7.0 |
-| `AI_Native_프로젝트_시드_프롬프트_Lite.md` | v2.7.0 |
+| `AI_Native_Project_Master_Seed_Prompt.md` | v2.8.0 |
+| `AI_Native_Project_Seed_Prompt_Compact.md` | v2.8.0 |
+| `AI_Native_Project_Seed_Prompt_Lite.md` | v2.8.0 |
+| `AI_Native_프로젝트_마스터_시드_프롬프트.md` | v2.8.0 |
+| `AI_Native_프로젝트_시드_프롬프트_Compact.md` | v2.8.0 |
+| `AI_Native_프로젝트_시드_프롬프트_Lite.md` | v2.8.0 |
 
 ## What is not here
 
