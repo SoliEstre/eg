@@ -13,7 +13,7 @@ EstreGenesis ships its seven plugins — the kit + six modules — as Claude Cod
 | `SKILL.md` (full set — exact count in the inventory below) | Agent Skills (`.agents/skills/`) | **Full** — same frontmatter, same procedure |
 | MCP servers (4) | `config.toml` `[mcp_servers.*]` | **Full** — MCP is cross-vendor; self-contained stdio servers (each runs from its plugin directory alone) |
 | `AGENTS.md` | `AGENTS.md` | **Native** — Codex's own durable-guidance file |
-| Lifecycle hooks (6) | *(no Codex equivalent)* | **Manual** — invoke the paired skill at the documented moment; see [`AGENTS.md`](AGENTS.md) |
+| Lifecycle hooks (each plugin's `hooks/hooks.json`) | Plugin-bundled hooks — described in Codex's documentation, **not verified in this repository** | **Manual until verified** — invoke the paired skill at the documented moment; see [`AGENTS.md`](AGENTS.md). Codex's asynchronous hooks do not start a turn when they finish, so no hook here wakes an idle Codex session; the background inbox waiter (`inbox-wait.cjs --once`) is a plain Node command and runs on any host; whether its exit wakes an idle Codex session is not verified |
 
 ## Install
 
@@ -55,7 +55,7 @@ node scripts/verify-nway-version.cjs         # the codex-adapter axis gates drif
 
 <!-- BEGIN AUTO-INVENTORY (gen-codex-adapter.cjs --write) -->
 
-**Skills projected: 48** across 8 modules · **MCP servers: 4**
+**Skills projected: 50** across 8 modules · **MCP servers: 4**
 
 ### Agent Skills (→ `.agents/skills/<dir>/SKILL.md`)
 
@@ -81,11 +81,13 @@ node scripts/verify-nway-version.cjs         # the codex-adapter axis gates drif
 | estregenesis | `eg-interview` | eg-interview |
 | estregenesis | `eg-memsync` | eg-memsync |
 | estregenesis | `eg-migration` | eg-migration |
+| estregenesis | `eg-peer` | eg-peer |
 | estregenesis | `eg-upgrade` | eg-upgrade |
 | estregenesis | `egboot` | egboot |
 | estregenesis | `eggrill` | eggrill |
 | estregenesis | `egmem` | egmem |
 | estregenesis | `egmig` | egmig |
+| estregenesis | `egpeer` | egpeer |
 | estregenesis | `egrich` | egrich |
 | estregenesis | `egsidecar` | egsidecar |
 | estregenesis | `egstatus` | egstatus |
