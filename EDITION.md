@@ -1,14 +1,14 @@
-# EG OS — edition 2026.12.6
+# EG OS — edition 2026.12.7
 
 > This repository is **composed**, not authored. Every file here is extracted from a single
 > upstream commit by `compose-eg.cjs`. Do not edit it in place — fix it upstream and recompose.
 
 | | |
 |---|---|
-| Edition | `2026.12.6` |
+| Edition | `2026.12.7` |
 | Upstream | [EstreGenesis](https://github.com/SoliEstre/EstreGenesis) |
-| Source commit | `fcd00fb9919c87a568c72c79e5a73fb9f7978baa` |
-| Source tag | `v2.6.214` |
+| Source commit | `f5adf7266ed49656062bea7f81ee235ce03d6ec2` |
+| Source tag | `v2.6.215` |
 
 ## Modules in this edition
 
@@ -16,7 +16,7 @@
 |---|---|---|
 | `estregenesis` | 0.7.1 | _(kit — no spec)_ |
 | `constellation` | 0.3.57 | [Constellation.md](Constellation.md) |
-| `superscalar` | 0.5.44 | [Superscalar.md](Superscalar.md) |
+| `superscalar` | 0.5.45 | [Superscalar.md](Superscalar.md) |
 | `hyperbrief` | 0.9.5 | [Hyperbrief.md](Hyperbrief.md) |
 | `greatpractice` | 0.3.6 | [Greatpractice.md](Greatpractice.md) |
 | `ultrasafe` | 0.2.16 | [Ultrasafe.md](Ultrasafe.md) |
